@@ -138,4 +138,94 @@ const NEWS = [
       "Each IPO reserves 35% for retail investors.",
       "Listings are scheduled for December 8-9 on BSE and NSE."
     ],
-    url: "https://www.ipoji.com/blog/december-2026-ipo-matangi-rubber-swara-baby-products-
+    url: "https://www.ipoji.com/blog/december-2026-ipo-matangi-rubber-swara-baby-products-monomark-engineering/"
+  },
+  {
+    date: "2026-11-30",
+    category: "Economy",
+    title: "India GDP grows 7.9% in July-September, beating forecasts",
+    points: [
+      "Real GDP grew 7.9% year-on-year in Q2 FY27, up from 7.8% in the previous quarter; nominal GDP grew 12.5%.",
+      "Manufacturing expanded 9.3% and private consumption 7.1%, while government spending fell 0.9%.",
+      "Agriculture grew 2.1%, slower than 3.6% in the prior quarter, amid deficient monsoon conditions.",
+      "The RBI has projected FY27 growth at 7.1%."
+    ],
+    url: "https://www.deccanherald.com/business/economy/indias-gdp-grows-79-in-july-september-beating-forecasts-4236430"
+  },
+  {
+    date: "2026-11-27",
+    category: "Economy",
+    title: "Factory output jumps 13.2% in October",
+    points: [
+      "Industrial production (IIP) grew 13.2% in October, more than double September's 6.3%.",
+      "A low base helped: output had contracted 0.9% in October 2025.",
+      "MoSPI released the data on Friday, November 27."
+    ],
+    url: "https://hdfcsky.com/news/indias-gdp-grows-7-9percent-in-july-sept-beats-rbi-forecast"
+  },
+  {
+    date: "2026-11-22",
+    category: "Corporate",
+    title: "109 mainboard IPOs have raised about Rs 1.58 lakh crore in 2026",
+    points: [
+      "109 mainboard IPOs have raised about Rs 1.58 lakh crore so far in 2026.",
+      "Nearly two dozen issues are in the pipeline for the final weeks of the year.",
+      "Names to watch include Avaada Electro, Razorpay, Cult.fit and Sembcorp Green Infra."
+    ],
+    url: "https://www.businesstoday.in/amp/markets/ipo-corner/story/ipo-rush-to-continue-in-2026-avaada-electro-razorpay-sembcorp-green-among-big-issues-key-details-568937-2026-11-22"
+  },
+  {
+    date: "2026-11-18",
+    category: "Global Economy",
+    title: "Fed minutes: nearly all officials expect a December rate hike",
+    points: [
+      "Fed minutes showed nearly all officials expect a quarter-point hike in December; some backed one in October and two floated a half-point move.",
+      "The Fed held its rate at 3.75%-4.00% in October after raising it in September, its first hike in three years.",
+      "Governor Christopher Waller backs a half-point hike, saying inflation is spreading to more goods and services.",
+      "Markets priced nearly 95% odds of a December hike (CME FedWatch) as of November 18; the next Fed meeting is December 8-9."
+    ],
+    url: "https://www.wral.com/news/ap/9e72f-fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/"
+  }
+];
+/* ============================================================ */
+
+function esc(s){return (s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function fmtDate(iso){
+  const d=new Date(iso+'T00:00:00');
+  if(isNaN(d)) return iso;
+  return d.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'});
+}
+
+function render(){
+  const feed=document.getElementById('feed');
+  const index=document.getElementById('index');
+  if(!NEWS.length){ feed.innerHTML='<p class="empty">No stories yet. Add your first entry in the NEWS array.</p>'; return; }
+
+  const sorted=[...NEWS].sort((a,b)=> b.date.localeCompare(a.date));
+  const byCat={};
+  sorted.forEach(n=>{ (byCat[n.category] ||= []).push(n); });
+
+  index.innerHTML='<div class="label">Sections</div>' + Object.keys(byCat).map(cat=>
+    `<a href="#${esc(cat).replace(/\s+/g,'-')}">${esc(cat)} <span class="count">(${byCat[cat].length})</span></a>`
+  ).join('');
+
+  feed.innerHTML=Object.entries(byCat).map(([cat,items])=>`
+    <section class="category" id="${esc(cat).replace(/\s+/g,'-')}">
+      <h2>${esc(cat)}</h2>
+      ${items.map(n=>`
+        <article class="item">
+          <div class="date">${fmtDate(n.date)}</div>
+          <h3>${esc(n.title)}</h3>
+          <ul class="points">
+            ${(n.points||[]).map(pt=>`<li>${esc(pt)}</li>`).join('')}
+          </ul>
+          ${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">Read source ↗</a>` : ''}
+        </article>
+      `).join('')}
+    </section>
+  `).join('');
+}
+render();
+</script>
+</body>
+</html>
