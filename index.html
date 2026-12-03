@@ -1,88 +1,141 @@
-{
-    date: "2026-09-30",
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ledger — Finance News for SIESCOMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EDE9DD; --ink:#1E2A38; --rule:#c9c2ab; --brass:#9C7A3C; --brass-bg:#e4d9be;
+    --muted:#6b6455;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px;}
+
+  header.masthead{border-bottom:3px double var(--ink);padding:34px 0 14px;text-align:center;}
+  header.masthead .kicker{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;color:var(--brass);}
+  header.masthead h1{font-family:'Newsreader',serif;font-size:2.6rem;margin:6px 0 4px;font-weight:600;}
+  header.masthead .dek{font-style:italic;color:var(--muted);font-size:.95rem;margin:0;}
+
+  .layout{display:grid;grid-template-columns:170px 1fr;gap:34px;margin-top:30px;}
+  @media (max-width:640px){ .layout{grid-template-columns:1fr;} }
+
+  nav.index{position:sticky;top:20px;align-self:start;font-family:'IBM Plex Mono',monospace;font-size:.8rem;}
+  nav.index .label{color:var(--muted);letter-spacing:.05em;margin-bottom:8px;}
+  nav.index a{display:block;color:var(--ink);text-decoration:none;padding:5px 0;border-bottom:1px solid var(--rule);}
+  nav.index a:hover{color:var(--brass);}
+  nav.index .count{color:var(--muted);}
+
+  section.category{margin-bottom:38px;}
+  section.category h2{font-family:'Newsreader',serif;font-size:1.3rem;font-weight:600;margin:0 0 4px;border-bottom:2px solid var(--ink);padding-bottom:6px;}
+
+  article.item{padding:16px 0;border-bottom:1px solid var(--rule);}
+  article.item:last-child{border-bottom:none;}
+  .date{font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--brass);}
+  article.item h3{font-family:'Newsreader',serif;font-size:1.15rem;margin:4px 0 8px;font-weight:600;line-height:1.3;}
+  ul.points{margin:0 0 8px;padding-left:20px;max-width:62ch;}
+  ul.points li{font-size:.92rem;line-height:1.5;margin-bottom:4px;}
+  article.item a{font-size:.82rem;color:var(--ink);border-bottom:1px solid var(--brass);text-decoration:none;}
+  article.item a:hover{color:var(--brass);}
+
+  .empty{font-style:italic;color:var(--muted);padding:20px 0;}
+  footer{text-align:center;color:var(--muted);font-size:.78rem;margin-top:50px;font-family:'IBM Plex Mono',monospace;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">SIESCOMS · MMS FIRST YEAR</div>
+    <h1>The Ledger</h1>
+    <p class="dek">Finance news, sorted and summarized for students, by a student.</p>
+  </header>
+
+  <div class="layout">
+    <nav class="index" id="index"></nav>
+    <main id="feed"></main>
+  </div>
+
+  <footer>Updated by hand · last entry shown first</footer>
+</div>
+
+<script>
+/* ============================================================
+   ADD YOUR NEWS HERE. Copy one block for each new story.
+   date: "YYYY-MM-DD"   category: pick any short label you like
+   points: 2-5 short bullet points, easy to revise from later
+   Every block must end with a comma "}," except the very last
+   one, which ends with just "}" (no comma).
+   ============================================================ */
+const NEWS = [
+  {
+    date: "2026-12-03",
     category: "Markets",
-    title: "Sensex, Nifty fall for third straight session as oil prices rebound",
+    title: "Sensex, Nifty slide for two sessions ahead of RBI policy; early rebound fades",
     points: [
-      "Sensex fell 48.78 points to 72,480.29 and Nifty50 dropped 95.75 points to 22,620.45.",
-      "Losses extended into a third session as oil prices rebounded on fading hopes of a US-Iran resolution.",
-      "Nifty Realty, Private Bank, and Media rose the most; Healthcare, Pharma, Consumer Durables, and Metal fell the most."
+      "On December 2, Sensex plunged 852.39 points (1.01%) to 83,630.69 and Nifty fell 223.25 points to 25,670 as rising crude oil prices rattled markets.",
+      "Markets had also fallen on December 1 on profit-booking after November's rally, with Sensex shedding 537.94 points to 84,483.08.",
+      "On December 3, indices opened higher on foreign inflows (FIIs bought Rs 1,288.40 crore on Wednesday) but slipped below previous closes amid rate-hike worries.",
+      "Brent crude was around $95.40 a barrel; investors are waiting for the RBI decision on December 4."
     ],
-    url: "https://www.business-standard.com/amp/markets/news/stock-market-live-september-30-sensex-today-nifty-gift-nifty-crude-oil-price-adroit-industries-share-ipo-today-126093000100_1.html"
+    url: "https://www.freepressjournal.in/business/stock-market-today-sensex-nifty-slip-into-red-after-opening-higher-amid-foreign-fund-inflows-ahead-of-rbi-monetary-policy-decision"
   },
   {
-    date: "2026-09-30",
-    category: "Markets",
-    title: "FIIs sell ₹10,148 crore as India VIX holds near 13.5",
-    points: [
-      "Foreign institutional investors were net sellers of ₹10,148 crore on September 30.",
-      "India VIX, the market's volatility gauge, stood at 13.50.",
-      "Bank Nifty outperformed the broader market, rising 0.69% even as the Nifty 50 fell 0.42%."
-    ],
-    url: ""
-  },
-  {
-    date: "2026-09-30",
-    category: "Global Economy",
-    title: "Cooler US PCE inflation cuts odds of an October Fed rate hike",
-    points: [
-      "A softer-than-expected US PCE inflation report strengthened the case for the Fed to pause in October.",
-      "Markets now price roughly a 37% chance of an October rate hike, down from about 75% a day earlier.",
-      "Bitcoin spiked above $85,000 before reversing to around $83,500; gold moved higher toward $4,200."
-    ],
-    url: "https://nexo.com/blog/markets-today-september-30"
-  },
-  {
-    date: "2026-09-30",
+    date: "2026-12-03",
     category: "Policy",
-    title: "RBI's October 7 rate call seen as a toss-up amid oil-driven inflation risk",
+    title: "RBI policy on December 4: markets brace for another rate hike",
     points: [
-      "The RBI's Monetary Policy Committee meets October 5-7, with the decision due on October 7.",
-      "The repo rate currently stands at 5.25%; markets price roughly a 50% chance of a 25 bps hike.",
-      "Rising oil prices and a weak rupee are the main forces pushing inflation risk higher ahead of the meeting."
+      "The MPC meets December 2-4, and Governor Sanjay Malhotra is due to announce the decision on December 4 at 10 am IST.",
+      "The repo rate is 5.50% after a 25 bps hike in October, the first increase since February 2023, when the stance also shifted to calibrated tightening.",
+      "Retail inflation hit 6.09% in October, above the RBI's 6% upper tolerance limit for the first time in two years.",
+      "Most economists expect a 25 bps hike. SBI Research and Nomura expect 50 bps (taking the rate to 6%), while JPMorgan expects 25 bps each in December, February and April."
     ],
-    url: "https://www.octagonai.co/markets/economics/global-central-banks/reserve-bank-of-india-rate-decision-in-october/"
+    url: "https://upstox.com/news/personal-finance/latest-updates/rbi-december-mpc-25-or-50-bps-what-the-rate-decision-could-mean-for-your-em-is-loans-and-savings/article-204211/"
   },
   {
-    date: "2026-09-30",
+    date: "2026-12-03",
     category: "Personal Finance",
-    title: "RBI's Oct 7 call: lock an FD now, or wait for a cut?",
+    title: "What the RBI rate decision could mean for your EMI and FD",
     points: [
-      "With inflation back above the 4% target, most economists expect the RBI to hold rates steady.",
-      "Savers may want to lock a long-term FD now, since top senior-citizen FDs pay up to 8.5% and SCSS 8.2%.",
-      "Borrowers shouldn't count on an EMI cut this round — check if your home loan is on the repo-linked EBLR (passes on cuts faster) rather than an older MCLR benchmark."
+      "Borrowers on floating-rate loans linked to external benchmarks could see lending rates rise after a hike.",
+      "Fixed-rate loans generally see no immediate change in the contracted rate.",
+      "FD rates may rise as banks compete for deposits, but not necessarily right away or by the same amount as the repo rate.",
+      "Check your loan benchmark, reset frequency and tenure instead of acting only on rate expectations."
     ],
-    url: "https://www.indianpaycalculator.in/web-stories/rbi-mpc-october-7-2026-fd-or-emi-decision"
+    url: "https://upstox.com/news/personal-finance/latest-updates/rbi-december-mpc-25-or-50-bps-what-the-rate-decision-could-mean-for-your-em-is-loans-and-savings/article-204211/"
   },
   {
-    date: "2026-09-30",
-    category: "Corporate",
-    title: "Jio Platforms gets SEBI approval for ~Rs 37,700 crore IPO",
-    points: [
-      "Jio Platforms has received SEBI approval for its IPO, targeting a fundraise of around Rs 37,700 crore.",
-      "NSE is also expected to receive approval soon for an IPO worth around Rs 30,000 crore.",
-      "September 2026 is shaping up as India's biggest IPO month of the year, with nearly 25 companies preparing to list."
-    ],
-    url: "https://askfuzz.ai/discover/news/ipo/7-companies-get-sebi-ipo-approval-including-jio-platforms"
-  },
-  {
-    date: "2026-09-30",
-    category: "Corporate",
-    title: "India Inc rushes to list ahead of SEBI approval expiry",
-    points: [
-      "Around 25-35 companies are rushing to launch IPOs before SEBI's extended approval window expired on September 30.",
-      "India Inc may raise up to Rs 25,000 crore in September 2026 through this rush of listings.",
-      "SEBI had given companies a one-time extension due to the prevailing geopolitical situation."
-    ],
-    url: "https://www.deccanchronicle.com/amp/business/market/busy-month-in-primary-market-companies-rush-to-list-before-expiry-of-regulatory-approval-1985030"
-  },
-  {
-    date: "2026-09-30",
+    date: "2026-12-01",
     category: "Markets",
-    title: "Nifty Realty and Bank Nifty rally while IT, Pharma, Metal underperform",
+    title: "Rupee steady near 92.4, up about 6% from its October record low",
     points: [
-      "Nifty Realty rose 1.62% and Bank Nifty gained 0.69%, both outperforming the broader Nifty 50.",
-      "Nifty Metal fell 1.50% and Nifty Pharma dropped 1.84%, among the day's weakest sectors.",
-      "Nifty IT remains down over 17% from a year ago, the worst annual performer among sector indices."
+      "The rupee settled unchanged at around 92.40 per dollar on December 1.",
+      "Over seven months it became Asia's best-performing currency, recovering nearly 6% from its record-low close of 96.88 on October 8.",
+      "On December 1 it touched an eight-month high near 91.55 intraday before giving up the gains.",
+      "Sustained foreign fund inflows into equities have supported the recovery."
     ],
-    url: ""
+    url: "https://www.deccanherald.com/business/markets/rupee-settles-unchanged-at-9240-against-us-dollar-4237688"
   },
+  {
+    date: "2026-12-01",
+    category: "Commodities",
+    title: "Gold and silver edge higher on MCX as crude rises",
+    points: [
+      "MCX December gold futures were around Rs 1,24,599 per 10 grams, up 0.48%, on the afternoon of December 1.",
+      "Silver was around Rs 1,52,723 per kg, up 1.66%.",
+      "Banking and IT stocks slid the same day as crude oil prices rose."
+    ],
+    url: "https://kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds"
+  },
+  {
+    date: "2026-12-01",
+    category: "Corporate",
+    title: "Three mainboard IPOs worth about Rs 1,101 crore open in first week of December",
+    points: [
+      "Matangi Rubber (December 1-3, Rs 163-172), Swara Baby Products (December 2-4, Rs 105-111) and Monomark Engineering (December 2-4, Rs 60-65).",
+      "Each IPO reserves 35% for retail investors.",
+      "Listings are scheduled for December 8-9 on BSE and NSE."
+    ],
+    url: "https://www.ipoji.com/blog/december-2026-ipo-matangi-rubber-swara-baby-products-
