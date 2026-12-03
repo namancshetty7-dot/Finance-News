@@ -1,57 +1,88 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Top 5 Latest News</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Source+Serif+4:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#F5F6F8;--surface:#fff;--ink:#101828;--muted:#586274;--line:#DCE1E9;
-  --accent:#0B5FFF;--live:#E5322D;
-  --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0D1117;--surface:#161B24;--ink:#E8ECF2;--muted:#98A2B3;--line:#273041;--accent:#6C9BFF}
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 1rem}
-
-/* Header */
-.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;padding:.8rem 0 .4rem}
-.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;letter-spacing:-.02em;margin:0}
-.dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--live);animation:pulse 2s ease-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--live) 55%,transparent)}70%,100%{box-shadow:0 0 0 .6rem transparent}}
-.search{display:flex;flex:1 1 260px;max-width:440px;margin-left:auto}
-.search input{flex:1;min-width:0;font:inherit;padding:.6rem .9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-right:0;border-radius:999px 0 0 999px}
-.search button{font:inherit;font-weight:600;padding:.6rem 1.1rem;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:0 999px 999px 0;cursor:pointer}
-.tabs{display:flex;gap:.45rem;overflow-x:auto;padding:.4rem 0 .8rem;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;font:inherit;font-weight:600;font-size:.92rem;padding:.4rem .95rem;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;cursor:pointer}
-.tab:hover{background:var(--surface)}
-.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-
-/* Section bar */
-.bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.75rem;margin:1.5rem 0 1rem}
-h1.title{margin:0;font-size:clamp(1.35rem,3.2vw,1.8rem);font-weight:800;letter-spacing:-.02em;line-height:1.15}
-.controls{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;font-size:.85rem;color:var(--muted)}
-.controls select,.icon-btn{font:inherit;font-size:.85rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.3rem .55rem;cursor:pointer}
-.controls select:disabled{opacity:.5;cursor:not-allowed}
-
-/* Lead story */
-.lead{position:relative;display:flex;align-items:flex-end;min-height:440px;border-radius:18px;overflow:hidden;color:#fff;background:#0f172a}
-.lead::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,10,18,.94) 0%,rgba(6,10,18,.6) 45%,rgba(6,10,18,.05) 100%)}
-.lead .media{position:absolute;inset:0}
-.lead-body{position:relative;z-index:1;padding:clamp(1.1rem,3vw,2rem);max-width:780px}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1rem;font-size:.85rem}
-.src{font-weight:800}
-.lead .src{background:#fff;color:#101828;padding:.1rem .55rem;border-radius:6px}
-.lead h2{margin:.7rem 0 .6rem;font-size:clamp(1.6rem,4.2vw,2.7rem);line-height:1.08;font-we
+{
+    date: "2026-09-30",
+    category: "Markets",
+    title: "Sensex, Nifty fall for third straight session as oil prices rebound",
+    points: [
+      "Sensex fell 48.78 points to 72,480.29 and Nifty50 dropped 95.75 points to 22,620.45.",
+      "Losses extended into a third session as oil prices rebounded on fading hopes of a US-Iran resolution.",
+      "Nifty Realty, Private Bank, and Media rose the most; Healthcare, Pharma, Consumer Durables, and Metal fell the most."
+    ],
+    url: "https://www.business-standard.com/amp/markets/news/stock-market-live-september-30-sensex-today-nifty-gift-nifty-crude-oil-price-adroit-industries-share-ipo-today-126093000100_1.html"
+  },
+  {
+    date: "2026-09-30",
+    category: "Markets",
+    title: "FIIs sell ₹10,148 crore as India VIX holds near 13.5",
+    points: [
+      "Foreign institutional investors were net sellers of ₹10,148 crore on September 30.",
+      "India VIX, the market's volatility gauge, stood at 13.50.",
+      "Bank Nifty outperformed the broader market, rising 0.69% even as the Nifty 50 fell 0.42%."
+    ],
+    url: ""
+  },
+  {
+    date: "2026-09-30",
+    category: "Global Economy",
+    title: "Cooler US PCE inflation cuts odds of an October Fed rate hike",
+    points: [
+      "A softer-than-expected US PCE inflation report strengthened the case for the Fed to pause in October.",
+      "Markets now price roughly a 37% chance of an October rate hike, down from about 75% a day earlier.",
+      "Bitcoin spiked above $85,000 before reversing to around $83,500; gold moved higher toward $4,200."
+    ],
+    url: "https://nexo.com/blog/markets-today-september-30"
+  },
+  {
+    date: "2026-09-30",
+    category: "Policy",
+    title: "RBI's October 7 rate call seen as a toss-up amid oil-driven inflation risk",
+    points: [
+      "The RBI's Monetary Policy Committee meets October 5-7, with the decision due on October 7.",
+      "The repo rate currently stands at 5.25%; markets price roughly a 50% chance of a 25 bps hike.",
+      "Rising oil prices and a weak rupee are the main forces pushing inflation risk higher ahead of the meeting."
+    ],
+    url: "https://www.octagonai.co/markets/economics/global-central-banks/reserve-bank-of-india-rate-decision-in-october/"
+  },
+  {
+    date: "2026-09-30",
+    category: "Personal Finance",
+    title: "RBI's Oct 7 call: lock an FD now, or wait for a cut?",
+    points: [
+      "With inflation back above the 4% target, most economists expect the RBI to hold rates steady.",
+      "Savers may want to lock a long-term FD now, since top senior-citizen FDs pay up to 8.5% and SCSS 8.2%.",
+      "Borrowers shouldn't count on an EMI cut this round — check if your home loan is on the repo-linked EBLR (passes on cuts faster) rather than an older MCLR benchmark."
+    ],
+    url: "https://www.indianpaycalculator.in/web-stories/rbi-mpc-october-7-2026-fd-or-emi-decision"
+  },
+  {
+    date: "2026-09-30",
+    category: "Corporate",
+    title: "Jio Platforms gets SEBI approval for ~Rs 37,700 crore IPO",
+    points: [
+      "Jio Platforms has received SEBI approval for its IPO, targeting a fundraise of around Rs 37,700 crore.",
+      "NSE is also expected to receive approval soon for an IPO worth around Rs 30,000 crore.",
+      "September 2026 is shaping up as India's biggest IPO month of the year, with nearly 25 companies preparing to list."
+    ],
+    url: "https://askfuzz.ai/discover/news/ipo/7-companies-get-sebi-ipo-approval-including-jio-platforms"
+  },
+  {
+    date: "2026-09-30",
+    category: "Corporate",
+    title: "India Inc rushes to list ahead of SEBI approval expiry",
+    points: [
+      "Around 25-35 companies are rushing to launch IPOs before SEBI's extended approval window expired on September 30.",
+      "India Inc may raise up to Rs 25,000 crore in September 2026 through this rush of listings.",
+      "SEBI had given companies a one-time extension due to the prevailing geopolitical situation."
+    ],
+    url: "https://www.deccanchronicle.com/amp/business/market/busy-month-in-primary-market-companies-rush-to-list-before-expiry-of-regulatory-approval-1985030"
+  },
+  {
+    date: "2026-09-30",
+    category: "Markets",
+    title: "Nifty Realty and Bank Nifty rally while IT, Pharma, Metal underperform",
+    points: [
+      "Nifty Realty rose 1.62% and Bank Nifty gained 0.69%, both outperforming the broader Nifty 50.",
+      "Nifty Metal fell 1.50% and Nifty Pharma dropped 1.84%, among the day's weakest sectors.",
+      "Nifty IT remains down over 17% from a year ago, the worst annual performer among sector indices."
+    ],
+    url: ""
+  },
