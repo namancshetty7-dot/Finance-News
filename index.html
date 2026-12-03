@@ -1,77 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Ledger — Finance News for SIESCOMS</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --paper:#EDE9DD; --ink:#1E2A38; --rule:#c9c2ab; --brass:#9C7A3C; --brass-bg:#e4d9be;
-    --muted:#6b6455;
-  }
-  *{box-sizing:border-box;}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
-  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px;}
-
-  header.masthead{border-bottom:3px double var(--ink);padding:34px 0 14px;text-align:center;}
-  header.masthead .kicker{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;color:var(--brass);}
-  header.masthead h1{font-family:'Newsreader',serif;font-size:2.6rem;margin:6px 0 4px;font-weight:600;}
-  header.masthead .dek{font-style:italic;color:var(--muted);font-size:.95rem;margin:0;}
-
-  .layout{display:grid;grid-template-columns:170px 1fr;gap:34px;margin-top:30px;}
-  @media (max-width:640px){ .layout{grid-template-columns:1fr;} }
-
-  nav.index{position:sticky;top:20px;align-self:start;font-family:'IBM Plex Mono',monospace;font-size:.8rem;}
-  nav.index .label{color:var(--muted);letter-spacing:.05em;margin-bottom:8px;}
-  nav.index a{display:block;color:var(--ink);text-decoration:none;padding:5px 0;border-bottom:1px solid var(--rule);}
-  nav.index a:hover{color:var(--brass);}
-  nav.index .count{color:var(--muted);}
-
-  section.category{margin-bottom:38px;}
-  section.category h2{font-family:'Newsreader',serif;font-size:1.3rem;font-weight:600;margin:0 0 4px;border-bottom:2px solid var(--ink);padding-bottom:6px;}
-
-  article.item{padding:16px 0;border-bottom:1px solid var(--rule);}
-  article.item:last-child{border-bottom:none;}
-  .date{font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--brass);}
-  article.item h3{font-family:'Newsreader',serif;font-size:1.15rem;margin:4px 0 8px;font-weight:600;line-height:1.3;}
-  ul.points{margin:0 0 8px;padding-left:20px;max-width:62ch;}
-  ul.points li{font-size:.92rem;line-height:1.5;margin-bottom:4px;}
-  article.item a{font-size:.82rem;color:var(--ink);border-bottom:1px solid var(--brass);text-decoration:none;}
-  article.item a:hover{color:var(--brass);}
-
-  .empty{font-style:italic;color:var(--muted);padding:20px 0;}
-  footer{text-align:center;color:var(--muted);font-size:.78rem;margin-top:50px;font-family:'IBM Plex Mono',monospace;}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header class="masthead">
-    <div class="kicker">SIESCOMS · MMS FIRST YEAR</div>
-    <h1>The Ledger</h1>
-    <p class="dek">Finance news, sorted and summarized for students, by a student.</p>
-  </header>
-
-  <div class="layout">
-    <nav class="index" id="index"></nav>
-    <main id="feed"></main>
-  </div>
-
-  <footer>Updated by hand · last entry shown first</footer>
-</div>
-
-<script>
-/* ============================================================
-   ADD YOUR NEWS HERE. Copy the block below for each new story.
-   date: "YYYY-MM-DD"   category: pick any short label you like
-   points: add 2-5 short bullet points — easy to revise from later
-   Every block below (except the very last one) must end with a
-   comma "}," — the last one ends with just "}" and no comma.
-   ============================================================ */
-const NEWS = [   {<!DOCTYPE html>
-<html lang="en">
-<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Top 5 Latest News</title>
@@ -100,191 +29,29 @@ a{color:inherit}
 .top-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;padding:.8rem 0 .4rem}
 .brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;letter-spacing:-.02em;margin:0}
 .dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--live);animation:pulse 2s ease-out infinite}
-@keyframes
-    date: "2026-09-30",
-    category: "Markets",
-    title: "Sensex, Nifty fall for third straight session as oil prices rebound",
-    points: [
-      "Sensex fell 48.78 points to 72,480.29 and Nifty50 dropped 95.75 points to 22,620.45.",
-      "Losses extended into a third session as oil prices rebounded on fading hopes of a US-Iran resolution.",
-      "Nifty Realty, Private Bank, and Media rose the most; Healthcare, Pharma, Consumer Durables, and Metal fell the most."
-    ],
-    url: "https://www.business-standard.com/amp/markets/news/stock-market-live-september-30-sensex-today-nifty-gift-nifty-crude-oil-price-adroit-industries-share-ipo-today-126093000100_1.html"
-  },
-  {
-    date: "2026-09-30",
-    category: "Markets",
-    title: "FIIs sell ₹10,148 crore as India VIX holds near 13.5",
-    points: [
-      "Foreign institutional investors were net sellers of ₹10,148 crore on September 30.",
-      "India VIX, the market's volatility gauge, stood at 13.50.",
-      "Bank Nifty outperformed the broader market, rising 0.69% even as the Nifty 50 fell 0.42%."
-    ],
-    url: ""
-  },
-  {
-    date: "2026-09-30",
-    category: "Global Economy",
-    title: "Cooler US PCE inflation cuts odds of an October Fed rate hike",
-    points: [
-      "A softer-than-expected US PCE inflation report strengthened the case for the Fed to pause in October.",
-      "Markets now price roughly a 37% chance of an October rate hike, down from about 75% a day earlier.",
-      "Bitcoin spiked above $85,000 before reversing to around $83,500; gold moved higher toward $4,200."
-    ],
-    url: "https://nexo.com/blog/markets-today-september-30"
-  },
-  {
-    date: "2026-09-30",
-    category: "Policy",
-    title: "RBI's October 7 rate call seen as a toss-up amid oil-driven inflation risk",
-    points: [
-      "The RBI's Monetary Policy Committee meets October 5-7, with the decision due on October 7.",
-      "The repo rate currently stands at 5.25%; markets price roughly a 50% chance of a 25 bps hike.",
-      "Rising oil prices and a weak rupee are the main forces pushing inflation risk higher ahead of the meeting."
-    ],
-    url: "https://www.octagonai.co/markets/economics/global-central-banks/reserve-bank-of-india-rate-decision-in-october/"
-  },
-  {
-    date: "2026-09-30",
-    category: "Personal Finance",
-    title: "RBI's Oct 7 call: lock an FD now, or wait for a cut?",
-    points: [
-      "With inflation back above the 4% target, most economists expect the RBI to hold rates steady.",
-      "Savers may want to lock a long-term FD now, since top senior-citizen FDs pay up to 8.5% and SCSS 8.2%.",
-      "Borrowers shouldn't count on an EMI cut this round — check if your home loan is on the repo-linked EBLR (passes on cuts faster) rather than an older MCLR benchmark."
-    ],
-    url: "https://www.indianpaycalculator.in/web-stories/rbi-mpc-october-7-2026-fd-or-emi-decision"
-  },
-  {
-    date: "2026-09-30",
-    category: "Corporate",
-    title: "Jio Platforms gets SEBI approval for ~Rs 37,700 crore IPO",
-    points: [
-      "Jio Platforms has received SEBI approval for its IPO, targeting a fundraise of around Rs 37,700 crore.",
-      "NSE is also expected to receive approval soon for an IPO worth around Rs 30,000 crore.",
-      "September 2026 is shaping up as India's biggest IPO month of the year, with nearly 25 companies preparing to list."
-    ],
-    url: "https://askfuzz.ai/discover/news/ipo/7-companies-get-sebi-ipo-approval-including-jio-platforms"
-  },
-  {
-    date: "2026-09-30",
-    category: "Corporate",
-    title: "India Inc rushes to list ahead of SEBI approval expiry",
-    points: [
-      "Around 25-35 companies are rushing to launch IPOs before SEBI's extended approval window expired on September 30.",
-      "India Inc may raise up to Rs 25,000 crore in September 2026 through this rush of listings.",
-      "SEBI had given companies a one-time extension due to the prevailing geopolitical situation."
-    ],
-    url: "https://www.deccanchronicle.com/amp/business/market/busy-month-in-primary-market-companies-rush-to-list-before-expiry-of-regulatory-approval-1985030"
-  },
-  {
-    date: "2026-09-30",
-    category: "Markets",
-    title: "Nifty Realty and Bank Nifty rally while IT, Pharma, Metal underperform",
-    points: [
-      "Nifty Realty rose 1.62% and Bank Nifty gained 0.69%, both outperforming the broader Nifty 50.",
-      "Nifty Metal fell 1.50% and Nifty Pharma dropped 1.84%, among the day's weakest sectors.",
-      "Nifty IT remains down over 17% from a year ago, the worst annual performer among sector indices."
-    ],
-    url: ""
-  },
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--live) 55%,transparent)}70%,100%{box-shadow:0 0 0 .6rem transparent}}
+.search{display:flex;flex:1 1 260px;max-width:440px;margin-left:auto}
+.search input{flex:1;min-width:0;font:inherit;padding:.6rem .9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-right:0;border-radius:999px 0 0 999px}
+.search button{font:inherit;font-weight:600;padding:.6rem 1.1rem;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:0 999px 999px 0;cursor:pointer}
+.tabs{display:flex;gap:.45rem;overflow-x:auto;padding:.4rem 0 .8rem;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;font:inherit;font-weight:600;font-size:.92rem;padding:.4rem .95rem;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;cursor:pointer}
+.tab:hover{background:var(--surface)}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
-  {
-    date: "2026-09-28",
-    category: "Policy",
-    title: "0.4% MDR on UPI merchant payments above Rs 2,000 from October 15",
-    points: [
-      "0.4% MDR applies to specified UPI person-to-merchant payments above Rs 2,000 from October 15, capped at Rs 300.",
-      "P2P transfers and payments up to Rs 2,000 stay free.",
-      "The Supreme Court refused an interim stay on the PIL filed by Anjan Datta.",
-      "The Centre, RBI and NPCI must respond within four weeks."
-    ],
-    url: ""
-  },
-  {
-    date: "2026-09-28",
-    category: "Policy",
-    title: "FY27 gross borrowing cut to Rs 15.99 lakh crore from Rs 17.2 lakh crore",
-    points: [
-      "Gross borrowing is cut to Rs 15.99 lakh crore from Rs 17.2 lakh crore.",
-      "Rs 7.86 lakh crore will be borrowed in the second half, including Rs 15,000 crore of green bonds.",
-      "The cut mainly reflects switches of maturing debt, not a lower funding need."
-    ],
-    url: ""
-  },
-  {
-    date: "2026-09-28",
-    category: "Policy",
-    title: "Net borrowing stays on budget, but bond yields in focus as rate hike looms",
-    points: [
-      "Net FY27 borrowing stays on budget, even though gross borrowing is cut.",
-      "The gross cut mainly reflects switches of maturing debt, so the funding need is unchanged.",
-      "With a rate hike likely, steady bond supply plus rising rates keeps yields in focus."
-    ],
-    url: ""
-  },
-  {
-    date: "2026-09-28",
-    category: "Markets",
-    title: "Markets fall as oil near $106 raises fears of an RBI rate hike",
-    points: [
-      "Markets fell sharply as high energy prices raised concerns about rate hikes, with Brent around $106 a barrel.",
-      "Economists expect the RBI to raise the repo rate by 25 bps at its October 5-7 meeting, with another increase in December.",
-      "HSBC's view is that these hikes would take the repo rate to 5.75%.",
-      "The RBI has been draining excess liquidity: the surplus has narrowed to below Rs 5 lakh crore from a peak of around Rs 10-11 lakh crore."
-    ],
-    url: "https://www.business-standard.com/amp/markets/news/stock-market-live-updates-september-28-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126092800062_1.html"
-  },
-  {
-    date: "2026-09-28",
-    category: "Markets",
-    title: "Rupee down about 6.5% this year, trading near historic lows",
-    points: [
-      "The rupee is down about 6.5% this year against the dollar and trading near historic lows.",
-      "Persistent outflows from Indian financial assets and elevated crude prices add to the pressure."
-    ],
-    url: "https://www.fxstreet.com/analysis/warning-the-rbis-october-rate-hike-may-be-too-late-as-oil-risks-mount-202609280914"
-  }
-];
-/* ============================================================ */
+/* Section bar */
+.bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.75rem;margin:1.5rem 0 1rem}
+h1.title{margin:0;font-size:clamp(1.35rem,3.2vw,1.8rem);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;font-size:.85rem;color:var(--muted)}
+.controls select,.icon-btn{font:inherit;font-size:.85rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.3rem .55rem;cursor:pointer}
+.controls select:disabled{opacity:.5;cursor:not-allowed}
 
-function esc(s){return (s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function fmtDate(iso){
-  const d=new Date(iso+'T00:00:00');
-  if(isNaN(d)) return iso;
-  return d.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'});
-}
-
-function render(){
-  const feed=document.getElementById('feed');
-  const index=document.getElementById('index');
-  if(!NEWS.length){ feed.innerHTML='<p class="empty">No stories yet. Add your first entry in the NEWS array.</p>'; return; }
-
-  const sorted=[...NEWS].sort((a,b)=> b.date.localeCompare(a.date));
-  const byCat={};
-  sorted.forEach(n=>{ (byCat[n.category] ||= []).push(n); });
-
-  index.innerHTML='<div class="label">Sections</div>' + Object.keys(byCat).map(cat=>
-    `<a href="#${esc(cat).replace(/\s+/g,'-')}">${esc(cat)} <span class="count">(${byCat[cat].length})</span></a>`
-  ).join('');
-
-  feed.innerHTML=Object.entries(byCat).map(([cat,items])=>`
-    <section class="category" id="${esc(cat).replace(/\s+/g,'-')}">
-      <h2>${esc(cat)}</h2>
-      ${items.map(n=>`
-        <article class="item">
-          <div class="date">${fmtDate(n.date)}</div>
-          <h3>${esc(n.title)}</h3>
-          <ul class="points">
-            ${(n.points||[]).map(pt=>`<li>${esc(pt)}</li>`).join('')}
-          </ul>
-          ${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">Read source ↗</a>` : ''}
-        </article>
-      `).join('')}
-    </section>
-  `).join('');
-}
-render();
-</script>
-</body>
-</html>
+/* Lead story */
+.lead{position:relative;display:flex;align-items:flex-end;min-height:440px;border-radius:18px;overflow:hidden;color:#fff;background:#0f172a}
+.lead::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,10,18,.94) 0%,rgba(6,10,18,.6) 45%,rgba(6,10,18,.05) 100%)}
+.lead .media{position:absolute;inset:0}
+.lead-body{position:relative;z-index:1;padding:clamp(1.1rem,3vw,2rem);max-width:780px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1rem;font-size:.85rem}
+.src{font-weight:800}
+.lead .src{background:#fff;color:#101828;padding:.1rem .55rem;border-radius:6px}
+.lead h2{margin:.7rem 0 .6rem;font-size:clamp(1.6rem,4.2vw,2.7rem);line-height:1.08;font-we
